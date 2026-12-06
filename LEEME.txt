@@ -1,0 +1,9 @@
+BASS EQ - Made by SG (repositorio nuevo)
+
+1. Crea un repositorio nuevo en GitHub llamado bass-eq (publico, sin README).
+2. Sube estos 5 archivos: BassEQApp.swift, BassEQEngine.swift, BassEQStyle.swift,
+   BassEQView.swift y project.yml.
+3. Add file > Create new file. Nombre: .github/workflows/build-ipa.yml
+   Pega el contenido de PEGAR-EN-GITHUB_build-ipa.yml y haz Commit.
+4. Actions > Build IPA > Run workflow. Espera unos 10 minutos.
+5. Releases > Bass EQ (latest) > BassEQ.ipa
